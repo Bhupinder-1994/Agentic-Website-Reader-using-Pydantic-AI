@@ -11,7 +11,7 @@ mcp_fetch_server = MCPServerStdio(
 )
 
 # configure groq api key
-os.environ["GROQ_API_KEY"] = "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"
+os.environ["GROQ_API_KEY"] = "USE API Kry here"
 
 # create the AI Agent
 agent = Agent(
